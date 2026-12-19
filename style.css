@@ -13,7 +13,6 @@ body{
     font-family: archivo, sans-serif;
     margin: 0px 0;
     padding: 6px 20 px 6 px 170px;
-    color-interpolation-filters: sRGB;
 }
 header h1,
 header p,
@@ -201,7 +200,7 @@ figcaption {
     transition: transform 0.4s ease;
     transform: translateY(135px);
 }
-#secret{
-    display: block;
+#fingus{
     min-height: 100vh;
+    background-color: rgb(65, 54, 74);
 }
